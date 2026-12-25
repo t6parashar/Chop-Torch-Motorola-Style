@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#FFFFFF</color>
+    <color name="card">#EEF1FD</color>
+    <color name="text">#11173A</color>
+    <color name="sub">#525A82</color>
+    <color name="accent">#2447E6</color>
+    <color name="on_accent">#FFFFFF</color>
+    <color name="tone">#D3DBFF</color>
+    <color name="line">#747CA3</color>
+    <color name="tick">#8FA0F5</color>
+    <color name="idle">#69708F</color>
+    <color name="idle_blade">#858CAB</color>
+    <color name="brand">#2447E6</color>
+    <color name="brand_blade">#4D6BF5</color>
+    <color name="brand_swing">#7F95FB</color>
+    <color name="beam">#FFD02E</color>
+    <color name="beam_ink">#101B5C</color>
+    <color name="beam_swing">#E0A800</color>
+    <color name="white">#FFFFFF</color>
+    <color name="on_brand_sub">#DFE5FF</color>
+    <bool name="light_bars">true</bool>
+    <style name="AppTheme" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowActionBar">false</item>
+        <item name="android:windowBackground">@color/bg</item>
+        <item name="android:statusBarColor">@color/bg</item>
+        <item name="android:navigationBarColor">@color/bg</item>
+        <item name="android:windowLightStatusBar">@bool/light_bars</item>
+        <item name="android:windowLightNavigationBar">@bool/light_bars</item>
+        <item name="android:colorAccent">@color/accent</item>
+    </style>
+    <style name="Sheet" parent="@android:style/Theme.DeviceDefault.DayNight">
+        <item name="android:windowNoTitle">true</item>
+        <item name="android:windowIsFloating">true</item>
+        <item name="android:windowMinWidthMajor">100%</item>
+        <item name="android:windowMinWidthMinor">100%</item>
+        <item name="android:windowBackground">@android:color/transparent</item>
+        <item name="android:backgroundDimEnabled">true</item>
+        <item name="android:windowAnimationStyle">@android:style/Animation.InputMethod</item>
+    </style>
+</resources>

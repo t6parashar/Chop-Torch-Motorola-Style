@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auto">आपोआप बंद</string>
+    <string name="bat">बॅकग्राउंडमध्ये चालू द्या</string>
+    <string name="bats">बॅटरी सेव्हिंग अ‍ॅप थांबवू शकते. परवानगीसाठी दाबा</string>
+    <string name="close">बंद करा</string>
+    <string name="covered">झाकलेला</string>
+    <string name="done">तुमचा चॉप सेट झाला</string>
+    <string name="dones">नंतर स्लायडरने बदलता येईल</string>
+    <string name="f_bat">बॅटरी परवानगी</string>
+    <string name="f_bg">बॅकग्राउंडमध्ये सुरू</string>
+    <string name="f_chop">चॉप सेन्सर</string>
+    <string name="f_fast">तुमचा सर्वात वेगवान चॉप / आवश्यक</string>
+    <string name="f_flash">फ्लॅश</string>
+    <string name="f_pocket">खिसा सेन्सर</string>
+    <string name="fix_title">काम करत नाही?</string>
+    <string name="hard">जोराचा झटका</string>
+    <string name="lang">भाषा बदला</string>
+    <string name="lit">टॉर्च सुरू आहे. बंद करण्यासाठी दोनदा झटका द्या</string>
+    <string name="made">Claude सोबत भारतात बनवले</string>
+    <string name="master">चॉपने टॉर्च</string>
+    <string name="min">मिनिटे</string>
+    <string name="my">तुमचा चॉप सेट करा</string>
+    <string name="myok">तुमचा चॉप सेट आहे</string>
+    <string name="mys">अ‍ॅपला तुमचा झटका शिकवा</string>
+    <string name="never">कधीच नाही</string>
+    <string name="off">चॉप बंद आहे. खालून सुरू करा</string>
+    <string name="ok">झाले</string>
+    <string name="open">मोफत आणि ओपन सोर्स, Apache 2.0</string>
+    <string name="poc">खिसा सुरक्षा</string>
+    <string name="pocs">खिशात किंवा बॅगेत टॉर्च लागणार नाही</string>
+    <string name="ready">फोनला दोनदा झटका द्या, टॉर्च लागेल</string>
+    <string name="redo">पुन्हा सेट करा</string>
+    <string name="reset">डीफॉल्टवर परत जा</string>
+    <string name="s1">दोनदा झटका द्या, मग थांबा</string>
+    <string name="s2">असे 3 वेळा करा</string>
+    <string name="sens">संवेदनशीलता</string>
+    <string name="soft">हलका झटका</string>
+    <string name="test">टॉर्च तपासा</string>
+    <string name="testoff">टॉर्च बंद करा</string>
+    <string name="vib">व्हायब्रेशन</string>
+    <string name="vibs">टॉर्च सुरू किंवा बंद होताना</string>
+</resources>

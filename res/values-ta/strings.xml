@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auto">தானாக அணையும்</string>
+    <string name="bat">பின்னணியில் இயங்க அனுமதிக்கவும்</string>
+    <string name="bats">பேட்டரி சேமிப்பு ஆப்பை நிறுத்தலாம். அனுமதிக்க அழுத்தவும்</string>
+    <string name="close">மூடு</string>
+    <string name="covered">மூடப்பட்டுள்ளது</string>
+    <string name="done">உங்கள் சாப் அமைக்கப்பட்டது</string>
+    <string name="dones">பிறகு ஸ்லைடரில் மாற்றலாம்</string>
+    <string name="f_bat">பேட்டரி அனுமதி</string>
+    <string name="f_bg">பின்னணியில் இயங்குகிறது</string>
+    <string name="f_chop">சாப் சென்சார்</string>
+    <string name="f_fast">உங்கள் வேகமான சாப் / தேவை</string>
+    <string name="f_flash">ஃபிளாஷ்</string>
+    <string name="f_pocket">பாக்கெட் சென்சார்</string>
+    <string name="fix_title">வேலை செய்யவில்லையா?</string>
+    <string name="hard">வேகமான அசைவு</string>
+    <string name="lang">மொழியை மாற்று</string>
+    <string name="lit">டார்ச் எரிகிறது. அணைக்க இருமுறை அசையுங்கள்</string>
+    <string name="made">Claude உடன் இந்தியாவில் உருவாக்கப்பட்டது</string>
+    <string name="master">சாப் மூலம் டார்ச்</string>
+    <string name="min">நிமி</string>
+    <string name="my">உங்கள் சாப்பை அமைக்கவும்</string>
+    <string name="myok">உங்கள் சாப் அமைக்கப்பட்டது</string>
+    <string name="mys">உங்கள் அசைவை ஆப்பிற்குக் கற்றுக்கொடுங்கள்</string>
+    <string name="never">இல்லை</string>
+    <string name="off">சாப் அணைந்துள்ளது. கீழே இயக்கவும்</string>
+    <string name="ok">முடிந்தது</string>
+    <string name="open">இலவசம், ஓப்பன் சோர்ஸ், Apache 2.0</string>
+    <string name="poc">பாக்கெட் பாதுகாப்பு</string>
+    <string name="pocs">பாக்கெட் அல்லது பையில் டார்ச் எரியாது</string>
+    <string name="ready">போனை இருமுறை வேகமாக அசையுங்கள், டார்ச் எரியும்</string>
+    <string name="redo">மீண்டும் அமைக்கவும்</string>
+    <string name="reset">இயல்புநிலைக்குத் திரும்பு</string>
+    <string name="s1">இருமுறை அசைத்து நிறுத்துங்கள்</string>
+    <string name="s2">இதை 3 முறை செய்யுங்கள்</string>
+    <string name="sens">உணர்திறன்</string>
+    <string name="soft">மெதுவான அசைவு</string>
+    <string name="test">டார்ச்சை சோதிக்கவும்</string>
+    <string name="testoff">டார்ச்சை அணைக்கவும்</string>
+    <string name="vib">அதிர்வு</string>
+    <string name="vibs">டார்ச் எரியும்போது அல்லது அணையும்போது</string>
+</resources>

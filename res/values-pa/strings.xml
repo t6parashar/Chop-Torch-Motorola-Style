@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auto">ਆਪਣੇ ਆਪ ਬੰਦ</string>
+    <string name="bat">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚੱਲਣ ਦਿਓ</string>
+    <string name="bats">ਬੈਟਰੀ ਸੇਵਿੰਗ ਐਪ ਨੂੰ ਰੋਕ ਸਕਦੀ ਹੈ। ਇਜਾਜ਼ਤ ਲਈ ਦਬਾਓ</string>
+    <string name="close">ਬੰਦ ਕਰੋ</string>
+    <string name="covered">ਢੱਕਿਆ ਹੋਇਆ</string>
+    <string name="done">ਤੁਹਾਡਾ ਚੌਪ ਸੈੱਟ ਹੋ ਗਿਆ</string>
+    <string name="dones">ਬਾਅਦ ਵਿੱਚ ਸਲਾਈਡਰ ਨਾਲ ਬਦਲ ਸਕਦੇ ਹੋ</string>
+    <string name="f_bat">ਬੈਟਰੀ ਇਜਾਜ਼ਤ</string>
+    <string name="f_bg">ਬੈਕਗ੍ਰਾਊਂਡ ਵਿੱਚ ਚਾਲੂ</string>
+    <string name="f_chop">ਚੌਪ ਸੈਂਸਰ</string>
+    <string name="f_fast">ਤੁਹਾਡਾ ਸਭ ਤੋਂ ਤੇਜ਼ ਚੌਪ / ਲੋੜੀਂਦਾ</string>
+    <string name="f_flash">ਫਲੈਸ਼</string>
+    <string name="f_pocket">ਜੇਬ ਸੈਂਸਰ</string>
+    <string name="fix_title">ਕੰਮ ਨਹੀਂ ਕਰ ਰਿਹਾ?</string>
+    <string name="hard">ਤੇਜ਼ ਝਟਕਾ</string>
+    <string name="lang">ਭਾਸ਼ਾ ਬਦਲੋ</string>
+    <string name="lit">ਟਾਰਚ ਚਾਲੂ ਹੈ। ਬੰਦ ਕਰਨ ਲਈ ਦੋ ਵਾਰ ਝਟਕੋ</string>
+    <string name="made">Claude ਨਾਲ ਭਾਰਤ ਵਿੱਚ ਬਣਿਆ</string>
+    <string name="master">ਚੌਪ ਨਾਲ ਟਾਰਚ</string>
+    <string name="min">ਮਿੰਟ</string>
+    <string name="my">ਆਪਣਾ ਚੌਪ ਸੈੱਟ ਕਰੋ</string>
+    <string name="myok">ਤੁਹਾਡਾ ਚੌਪ ਸੈੱਟ ਹੈ</string>
+    <string name="mys">ਐਪ ਨੂੰ ਆਪਣਾ ਝਟਕਾ ਸਿਖਾਓ</string>
+    <string name="never">ਕਦੇ ਨਹੀਂ</string>
+    <string name="off">ਚੌਪ ਬੰਦ ਹੈ। ਹੇਠਾਂ ਤੋਂ ਚਾਲੂ ਕਰੋ</string>
+    <string name="ok">ਹੋ ਗਿਆ</string>
+    <string name="open">ਮੁਫ਼ਤ ਅਤੇ ਓਪਨ ਸੋਰਸ, Apache 2.0</string>
+    <string name="poc">ਜੇਬ ਸੁਰੱਖਿਆ</string>
+    <string name="pocs">ਜੇਬ ਜਾਂ ਬੈਗ ਵਿੱਚ ਟਾਰਚ ਨਹੀਂ ਜਗੇਗੀ</string>
+    <string name="ready">ਫ਼ੋਨ ਨੂੰ ਦੋ ਵਾਰ ਝਟਕੋ, ਟਾਰਚ ਜਗ ਪਵੇਗੀ</string>
+    <string name="redo">ਦੁਬਾਰਾ ਸੈੱਟ ਕਰੋ</string>
+    <string name="reset">ਡਿਫਾਲਟ ਤੇ ਵਾਪਸ ਜਾਓ</string>
+    <string name="s1">ਦੋ ਵਾਰ ਝਟਕੋ, ਫਿਰ ਰੁਕੋ</string>
+    <string name="s2">ਇਹ 3 ਵਾਰ ਕਰੋ</string>
+    <string name="sens">ਸੰਵੇਦਨਸ਼ੀਲਤਾ</string>
+    <string name="soft">ਹਲਕਾ ਝਟਕਾ</string>
+    <string name="test">ਟਾਰਚ ਚੈੱਕ ਕਰੋ</string>
+    <string name="testoff">ਟਾਰਚ ਬੰਦ ਕਰੋ</string>
+    <string name="vib">ਵਾਈਬ੍ਰੇਸ਼ਨ</string>
+    <string name="vibs">ਟਾਰਚ ਚਾਲੂ ਜਾਂ ਬੰਦ ਹੋਣ ਤੇ</string>
+</resources>

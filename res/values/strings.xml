@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name" translatable="false">Chop Torch</string>
+    <string name="auto">Turn off by itself</string>
+    <string name="bat">Let it run in background</string>
+    <string name="bats">Battery saving may stop the app. Tap to allow</string>
+    <string name="close">Close</string>
+    <string name="covered">covered</string>
+    <string name="done">Your chop is set</string>
+    <string name="dones">Use the slider to adjust it later</string>
+    <string name="f_bat">Battery permission</string>
+    <string name="f_bg">Running in background</string>
+    <string name="f_chop">Chop sensor</string>
+    <string name="f_fast">Your fastest chop / needed</string>
+    <string name="f_flash">Flash</string>
+    <string name="f_pocket">Pocket sensor</string>
+    <string name="fix_title">Not working?</string>
+    <string name="hard">Hard chop</string>
+    <string name="lang">Change language</string>
+    <string name="lit">Torch is on. Chop twice to turn it off</string>
+    <string name="made">Made in India with Claude</string>
+    <string name="master">Chop for torch</string>
+    <string name="min">min</string>
+    <string name="my">Set your own chop</string>
+    <string name="myok">Your chop is set</string>
+    <string name="mys">Teach the app how you chop</string>
+    <string name="never">Never</string>
+    <string name="off">Chop is off. Turn it on below</string>
+    <string name="ok">Done</string>
+    <string name="open">Free and open source, Apache 2.0</string>
+    <string name="poc">Pocket guard</string>
+    <string name="pocs">Stays off in a pocket or bag</string>
+    <string name="ready">Chop the phone twice and the torch turns on</string>
+    <string name="redo">Set again</string>
+    <string name="reset">Back to default</string>
+    <string name="s1">Chop twice, then stop</string>
+    <string name="s2">Do this 3 times</string>
+    <string name="sens">Sensitivity</string>
+    <string name="soft">Light chop</string>
+    <string name="test">Test torch</string>
+    <string name="testoff">Turn torch off</string>
+    <string name="vib">Vibrate</string>
+    <string name="vibs">When the torch turns on or off</string>
+</resources>

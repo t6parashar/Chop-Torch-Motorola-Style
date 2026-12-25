@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="auto">దానంతట అదే ఆగుతుంది</string>
+    <string name="bat">బ్యాక్‌గ్రౌండ్‌లో నడవనివ్వండి</string>
+    <string name="bats">బ్యాటరీ సేవింగ్ యాప్‌ను ఆపవచ్చు. అనుమతించడానికి నొక్కండి</string>
+    <string name="close">మూసివేయండి</string>
+    <string name="covered">మూసి ఉంది</string>
+    <string name="done">మీ చాప్ సెట్ అయింది</string>
+    <string name="dones">తర్వాత స్లైడర్‌తో మార్చవచ్చు</string>
+    <string name="f_bat">బ్యాటరీ అనుమతి</string>
+    <string name="f_bg">బ్యాక్‌గ్రౌండ్‌లో నడుస్తోంది</string>
+    <string name="f_chop">చాప్ సెన్సార్</string>
+    <string name="f_fast">మీ వేగవంతమైన చాప్ / అవసరం</string>
+    <string name="f_flash">ఫ్లాష్</string>
+    <string name="f_pocket">జేబు సెన్సార్</string>
+    <string name="fix_title">పని చేయడం లేదా?</string>
+    <string name="hard">వేగంగా ఊపడం</string>
+    <string name="lang">భాష మార్చండి</string>
+    <string name="lit">టార్చ్ వెలుగుతోంది. ఆపడానికి రెండుసార్లు ఊపండి</string>
+    <string name="made">Claude తో భారతదేశంలో తయారైంది</string>
+    <string name="master">చాప్‌తో టార్చ్</string>
+    <string name="min">నిమి</string>
+    <string name="my">మీ చాప్‌ను సెట్ చేయండి</string>
+    <string name="myok">మీ చాప్ సెట్ అయింది</string>
+    <string name="mys">మీరు ఎలా ఊపుతారో యాప్‌కు నేర్పండి</string>
+    <string name="never">వద్దు</string>
+    <string name="off">చాప్ ఆఫ్‌లో ఉంది. కింద ఆన్ చేయండి</string>
+    <string name="ok">పూర్తయింది</string>
+    <string name="open">ఉచితం, ఓపెన్ సోర్స్, Apache 2.0</string>
+    <string name="poc">జేబు రక్షణ</string>
+    <string name="pocs">జేబులో లేదా బ్యాగులో టార్చ్ వెలగదు</string>
+    <string name="ready">ఫోన్‌ను రెండుసార్లు వేగంగా ఊపండి, టార్చ్ వెలుగుతుంది</string>
+    <string name="redo">మళ్లీ సెట్ చేయండి</string>
+    <string name="reset">డిఫాల్ట్‌కు తిరిగి వెళ్ళండి</string>
+    <string name="s1">రెండుసార్లు ఊపి, ఆగండి</string>
+    <string name="s2">ఇలా 3 సార్లు చేయండి</string>
+    <string name="sens">సున్నితత్వం</string>
+    <string name="soft">నెమ్మదిగా ఊపడం</string>
+    <string name="test">టార్చ్ పరీక్షించండి</string>
+    <string name="testoff">టార్చ్ ఆపండి</string>
+    <string name="vib">వైబ్రేషన్</string>
+    <string name="vibs">టార్చ్ వెలిగినప్పుడు లేదా ఆరినప్పుడు</string>
+</resources>

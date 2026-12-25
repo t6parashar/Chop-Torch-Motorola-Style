@@ -1,0 +1,4 @@
+choptorch.keystore
+keystore.pass
+*.apk
+*.idsig
